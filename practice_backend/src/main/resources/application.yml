@@ -1,0 +1,20 @@
+spring:
+  application:
+    name:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3310/board_db
+    username: root
+    password: 1q2w3e4r
+jwt:
+  secret: 089be4e5a0334b395778e42cd29f0e6c8b9fd68bdac75da9be8961c3f82640639b9fd8b02671c6ee37eb831b777468695b3537f6502a60a538464e83aa1ee341
+
+springdoc:
+  swagger-ui:
+    path: /doc
+
+mybatis:
+  mapper-locations: classpath:mapper/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+  type-aliases-package: com.korit.practice_backend.entity
